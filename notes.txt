@@ -1,0 +1,3 @@
+Release notes for the demo project.
+
+This file holds human readable notes about each release.
